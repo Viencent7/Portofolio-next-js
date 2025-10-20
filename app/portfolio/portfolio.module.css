@@ -1,0 +1,267 @@
+.container {
+  background-color: #000;
+  color: #fff;
+  padding: 2rem;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Layout utama kiri-kanan */
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #111;
+  padding: 3rem;
+  border-radius: 1rem;
+  box-shadow: 0 0 20px rgba(255, 255, 0, 0.1);
+  gap: 2rem;
+}
+
+/* Bagian kiri: teks dan deskripsi */
+.left {
+  flex: 1;
+  text-align: left;
+}
+
+.name {
+  font-size: 3rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 0.3rem;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.role {
+  color: grey;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.bio {
+  color: #d1d5db;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.skills span {
+  background-color: grey;
+  color: white;
+  padding: 0.4rem 0.8rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  transition: all 0.3s ease;
+}
+
+.skills span:hover {
+  background-color: white;
+  color: black;
+  transform: scale(1.1);
+box-shadow: #efefef 0 0 15px;
+}
+
+.socials a {
+  color: white;
+  text-decoration: none;
+  margin-right: 0.8rem;
+  font-weight: 500;
+  transition: color 0.2s;
+  
+}
+
+.socials a:hover {
+  color: #facc15;
+  
+}
+
+.right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.profileImage {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #efefef;
+  transition: transform 0.3s ease;
+}
+
+.profileImage:hover {
+  transform: scale(1.05);
+  box-shadow: #efefef 0 0 15px;
+}
+
+/* Responsif untuk layar kecil */
+@media (max-width: 768px) {
+  .card {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 2rem;
+  }
+
+  .left {
+    text-align: center;
+  }
+
+  .right {
+    margin-bottom: 1.5rem;
+  }
+
+  .profileImage {
+    width: 180px;
+    height: 180px;
+  }
+}
+
+.role {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+
+  /* Warna gradien statis (kuning ke oranye) */
+  background: linear-gradient(90deg, #ffcc00, #ff9900);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.social-media a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border: 1px solid #333;
+  border-radius: 50%;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.social-media a:hover {
+  background-color: #ffcc00;
+  color: #000;
+  border-color: #ffcc00;
+  transform: scale(1.1);
+}
+
+.educationSection {
+  background-color: #0a0a0a;
+  color: #fff;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.sectionTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2.5rem;
+  color: white;
+}
+
+.timeline {
+  position: relative;
+  max-width: 700px;
+  margin: 0 auto;
+  padding-left: 20px;
+  border-left: 2px solid white;
+}
+
+.timelineItem {
+  position: relative;
+  margin-bottom: 2rem;
+  text-align: left;
+  transition: all 0.3s ease;
+}
+.timelineItem:hover {
+  position: relative;
+  margin-bottom: 2rem;
+  text-align: left;
+  color:black;
+  background-color: white;
+  transform: scale(1.1);
+  box-shadow: white 0 0 10px;
+
+}
+
+.timelineDot {
+  width: 14px;
+  height: 14px;
+  background-color: white;
+  border-radius: 50%;
+  position: absolute;
+  left: -8px;
+  top: 5px;
+}
+
+.timelineContent {
+  background-color: #111;
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(255, 255, 0, 0.1);
+}
+
+.timelineContent h3 {
+  font-size: 1.2rem;
+  color: #fff;
+  margin-bottom: 0.3rem;
+}
+
+.timelineDate {
+  color: #ffcc00;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.timelineContent p {
+  color: #d1d5db;
+  font-size: 0.95rem;
+}
+
+.languagesSection {
+  background-color: #000;
+  color: #fff;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.languagesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 2rem;
+  max-width: 900px;
+  margin: 2rem auto 0;
+}
+
+.languageCard {
+  background-color: #111;
+  border-radius: 12px;
+  padding: 1.5rem 1rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 0 15px rgba(255, 255, 0, 0.05);
+}
+
+.languageCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 20px rgba(255, 255, 0, 0.25);
+}
+
+.languageCard img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 1rem;
+}
+
+.languageCard p {
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+}
